@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T03:16:39Z",
+  "updated_at": "2026-05-31T03:31:32Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -1887,6 +1887,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "nasa", "eonet", "natural-events", "hazards", "geodata"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-nasa-eonet-events"
+    },
+    {
+      "name": "animus-subject-nasa-donki-flares",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-nasa-donki-flares",
+      "latest_tag": "v0.1.0",
+      "description": "NASA DONKI solar flares subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-nasa-donki-flares",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "nasa", "donki", "solar-flares", "space-weather"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-nasa-donki-flares"
     },
     {
       "name": "animus-subject-nager-public-holidays",
