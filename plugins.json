@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T06:24:32Z",
+  "updated_at": "2026-05-31T06:37:06Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -3226,6 +3226,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "pypi", "python", "packages", "releases"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-pypi-releases"
+    },
+    {
+      "name": "animus-subject-pypi-downloads",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-pypi-downloads",
+      "latest_tag": "v0.1.0",
+      "description": "PyPI package download counts subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-pypi-downloads",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "pypi", "python", "downloads", "packages"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-pypi-downloads"
     },
     {
       "name": "animus-subject-quay-tags",
