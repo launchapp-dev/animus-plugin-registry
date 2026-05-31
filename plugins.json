@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T05:03:09Z",
+  "updated_at": "2026-05-31T05:13:10Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -366,6 +366,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "bugzilla", "bugs", "issue-tracking", "open-source"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-bugzilla"
+    },
+    {
+      "name": "animus-subject-caniuse-features",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-caniuse-features",
+      "latest_tag": "v0.1.0",
+      "description": "Can I Use browser support features subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-caniuse-features",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "caniuse", "browser-support", "frontend", "web-platform"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-caniuse-features"
     },
     {
       "name": "animus-subject-capec-attack-patterns",
