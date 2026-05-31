@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T03:41:43Z",
+  "updated_at": "2026-05-31T03:53:40Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -2836,6 +2836,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "open-meteo", "historical-weather", "archive", "meteorology"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-openmeteo-historical-weather"
+    },
+    {
+      "name": "animus-subject-opensky-states",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-opensky-states",
+      "latest_tag": "v0.1.0",
+      "description": "OpenSky Network aircraft state vectors subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-opensky-states",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "opensky", "aircraft", "aviation", "state-vectors"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-opensky-states"
     },
     {
       "name": "animus-subject-opentargets-targets",
