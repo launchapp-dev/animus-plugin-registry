@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T05:36:26Z",
+  "updated_at": "2026-05-31T05:50:54Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -327,6 +327,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "bitbucket", "issues", "atlassian", "issue-tracking"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-bitbucket"
+    },
+    {
+      "name": "animus-subject-bluesky-author-posts",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-bluesky-author-posts",
+      "latest_tag": "v0.1.0",
+      "description": "Bluesky author feed posts subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-bluesky-author-posts",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "bluesky", "atproto", "social", "posts"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-bluesky-author-posts"
     },
     {
       "name": "animus-subject-bls-series-observations",
