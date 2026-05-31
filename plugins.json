@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T05:22:51Z",
+  "updated_at": "2026-05-31T05:36:26Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -3694,6 +3694,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "rss", "atom", "feeds", "monitoring"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-web-feed-items"
+    },
+    {
+      "name": "animus-subject-web-features-baseline",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-web-features-baseline",
+      "latest_tag": "v0.1.0",
+      "description": "WebDX web-features Baseline subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-web-features-baseline",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "web-features", "baseline", "webdx", "browser-support"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-web-features-baseline"
     },
     {
       "name": "animus-subject-who-gho-indicators",
