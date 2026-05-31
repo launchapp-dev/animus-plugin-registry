@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "registry_version": "0.2.0",
-  "updated_at": "2026-05-31T06:50:35Z",
+  "updated_at": "2026-05-31T07:01:15Z",
   "plugins": [
     {
       "name": "animus-provider-claude",
@@ -1497,6 +1497,19 @@
       "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
       "tags": ["subject", "homebrew", "formulae", "casks", "packages", "versions"],
       "install_hint": "animus plugin install launchapp-dev/animus-subject-homebrew-versions"
+    },
+    {
+      "name": "animus-subject-homebrew-analytics",
+      "kind": "subject_backend",
+      "repo": "launchapp-dev/animus-subject-homebrew-analytics",
+      "latest_tag": "v0.1.0",
+      "description": "Homebrew analytics subject backend plugin for Animus",
+      "homepage": "https://github.com/launchapp-dev/animus-subject-homebrew-analytics",
+      "license": "Elastic-2.0",
+      "stability": "alpha",
+      "platforms": ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "aarch64-unknown-linux-gnu"],
+      "tags": ["subject", "homebrew", "analytics", "formulae", "installs"],
+      "install_hint": "animus plugin install launchapp-dev/animus-subject-homebrew-analytics"
     },
     {
       "name": "animus-subject-huggingface-models",
