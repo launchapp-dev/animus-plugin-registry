@@ -98,7 +98,7 @@
       "name": "animus-subject-default",
       "kind": "subject_backend",
       "repo": "launchapp-dev/animus-subject-default",
-      "latest_tag": "v0.1.2",
+      "latest_tag": "v0.1.4",
       "description": "Default in-tree task subject backend plugin for Animus",
       "homepage": "https://github.com/launchapp-dev/animus-subject-default",
       "license": "Elastic-2.0",
